@@ -1,0 +1,24 @@
+{
+  "all": true,
+  "include": [
+    "src/filter.js",
+    "src/chunk.js",
+    "src/slice.js",
+    "src/toNumber.js",
+    "src/reduce.js",
+    "src/isEmpty.js",
+    "src/defaultTo.js",
+    "src/add.js",
+    "src/get.js",
+    "src/has.js",
+    "src/upperFisrt.js"
+  ],
+  "exclude": ["src/.internal/**", "test/**"],
+  "reporter": ["text", "html", "lcov"],
+  "per-file": true,
+  "check-coverage": true,
+  "lines": 80,
+  "functions": 80,
+  "branches": 80,
+  "statements": 80
+}
