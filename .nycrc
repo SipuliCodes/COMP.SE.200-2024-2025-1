@@ -11,7 +11,7 @@
     "src/add.js",
     "src/get.js",
     "src/has.js",
-    "src/upperFisrt.js"
+    "src/upperFirst.js"
   ],
   "exclude": ["src/.internal/**", "test/**"],
   "reporter": ["text", "html", "lcov"],
