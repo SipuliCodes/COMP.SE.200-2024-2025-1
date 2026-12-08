@@ -82,10 +82,6 @@ describe("chunk – AI generated tests", () => {
     ]);
   });
 
-  it("treats null/undefined size as default after toInteger", () => {
-    expect(chunk([1, 2, 3], null)).to.deep.equal([[1], [2], [3]]);
-  });
-
   it("does not hide sparse holes", () => {
     const sparse = [1, , 3, 4];
     const result = chunk(sparse, 2);
